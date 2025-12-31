@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="html, css, 網頁, JS, javascript">
+    <meta name="description" content="Here is my page.">
+    <meta name="author" content="Helen">
+    <title>Bootstrap demo</title>
+    <!--bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!--字型-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif+TC:wght@200..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <!--icon-->
+    <link rel="stylesheet" href="http://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!--css-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container">
+    <a class="navbar-brand" href="index.html">
+      <img src="img/logo.png" alt="logo" width="64">
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+      data-bs-target="#navbarSupportedContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">首頁</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">最新消息</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">行程安排</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">春季賞花</a></li>
+            <li><a class="dropdown-item" href="#">秋季賞花</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link disabled">詢問行程</a></li>
+      </ul>
+
+      <form class="d-flex">
+        <input class="form-control me-2" style="width:180px" type="search" placeholder="Search">
+        <button class="btn btn-outline-primary">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+    </header>
+    <section id="intro"
+        style="background: linear-gradient(45deg, rgba(243, 202, 236, 0.9), transparent) 20%, url(img/view.jpg) no-repeat center;background-size: cover;">
+        <div class="container">
+            <div class="col-12 col-md-6">
+                <h1 class="display-4 text-light fw-meduim">最美的季節留給自己</h1>
+                <p class="lead text-light mt-3">櫻花與楓紅兩個交錯的季節，剛剛好的旅行時光</p>
+                <a href="#" class="btn rounded-2">了解更多</a>
+            </div>
+        </div>
+    </section>
+    <section id="second">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-10">
+                    <h3 class="text-center">城市與自然巡禮</h3>
+                    <div class="row justify-content-around align-items-center">
+                        <div class="col-md-5 self">
+                            <img src="img/Itinerary Overview.jpg" alt="">
+                        </div>
+                        <div class="col-md-6">
+                            <img src="img/logo.png" class="d-block mb-3" alt="logo" width="110">
+                            <p class="lead mb-5">四季交織的旅程：從春天到秋天，探索現代都市與自然之美。</p>
+                            <ul>
+                                <li class="mb-3">深度日本：秋日限定！京都楓紅與溫泉之旅</li>
+                                <li class="my-3">早鳥優惠！春日櫻花季，東京/大阪自由行</li>
+                                <li class="my-3">春日限定：首爾櫻花美食五日遊，浪漫啟程！</li>
+                                <li class="my-3">文化之旅：釜山/濟州島，海島與歷史的邂逅</li>
+                                <li class="my-3">親子同遊！日本主題樂園與自然體驗八日遊</li>
+                            </ul>
+                    </div>        
+                </div>    
+            </div>    
+        </div>
+    </section>
+     <section id="latest">
+        <div class="container">
+            <div class="row text-center">
+                <h3>推薦方案</h3>
+                <div class="col-md-4 text-left">
+                    <div class="outer">
+                        <a href="#">
+                            <div class="upper">
+                                <img src="img/Kyoto.jpg" alt="">
+                                <div class="innertext">
+                                    <span class="text-light fw-semibold">京都秋日限定</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="lower">
+                            <h3>楓紅溫泉療癒之旅</h3>
+                            <p><i class="fa-solid fa-location-dot"></i>日本京都</p>
+                            <p><i class="fa-solid fa-calendar"></i>2026 / 11 / 15 ~ 2026 / 11 / 25</p>
+                            <button class="btn mt-3">了解更多</button>
+                    </div>
+                </div>
+            </div>
+                        <div class="col-md-4 text-left">
+                    <div class="outer">
+                        <a href="#">
+                            <div class="upper">
+                                <img src="img/Seoul.jpg" alt="">
+                                <div class="innertext">
+                                    <span class="text-light fw-semibold">首爾春日限定</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="lower">
+                            <h3>粉色浪漫，即刻啟程</h3>
+                            <p><i class="fa-solid fa-location-dot"></i>韓國首爾</p>
+                            <p><i class="fa-solid fa-calendar"></i>2026 / 3 / 28 ~ 2026 / 4 / 5</p>
+                            <button class="btn mt-3">了解更多</button>
+                    </div>
+                </div>
+            </div>
+                        <div class="col-md-4 text-left">
+                    <div class="outer">
+                        <a href="#">
+                            <div class="upper">
+                                <img src="img/Osaka.jpg" alt="">
+                                <div class="innertext">
+                                    <span class="text-light fw-semibold">早鳥優惠</span>
+                                </div>
+                            </div>
+                        </a>
+                        <div class="lower">
+                            <h3>大阪遊樂園自由行</h3>
+                            <p><i class="fa-solid fa-location-dot"></i>日本大阪</p>
+                            <p><i class="fa-solid fa-calendar"></i>2026 / 4 / 10 ~ 2026 / 4 / 20</p>
+                            <button class="btn mt-3">了解更多</button>
+                    </div>
+                </div>
+            </div>        
+        </div>
+     </section>
+     <section id="email">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8 offset-md-2 text-center">
+                    <h4>訂閱 Seasons Map</h4>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-8 offset-md-2 text-center">
+                    <p>立即訂閱 Seasons Map，不錯過每個季節的獨家行程！</p>
+                    <div class="d-flex flex-column">
+                        <div class="p-2">
+                            <input type="text" class="form-control" placeholder="請輸入E-mail" aria-label="Sizing example input" aria-describedby="addon-wrapping">
+                        </div>
+                        <div class="p-2">
+                            <a class="btn btn-primary btn-lg" href="#" role="button">立即訂閱</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+     </section>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="img/logo.png" alt="" width="120">
+                    <p>暫離日常，換個環境<br>從Seasons Map旅途開始您的療癒之旅</p>
+                </div>
+                <div class="col-md-4">
+                    <h4>網站地圖</h4>
+                    <ul>
+                        <li><a href="#">首頁</a></li>
+                        <li><a href="#">最新消息</a></li>
+                    </ul>
+                    <ul>
+                        <li><a href="#">行程安排</a></li>
+                        <li><a href="#">詢問行程</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h4>聯絡我們</h4>
+                    <p>台北市信義區松仁路100號8樓<br>
+                        Phone：(02) 8765-4321<br>
+                        E-mail：<a href="mailto:service@seasonsmap.com">service@seasonsmap.com</a>
+                    </p>
+                </div>
+            </div>  
+        </div>
+    </footer>
+</body>
+</html>
